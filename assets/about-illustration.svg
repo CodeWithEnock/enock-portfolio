@@ -1,0 +1,58 @@
+<svg width="400" height="400" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background Circle -->
+  <circle cx="200" cy="200" r="180" fill="#E8F4F8"/>
+  
+  <!-- Character -->
+  <!-- Head -->
+  <circle cx="200" cy="160" r="70" fill="#FFCC99"/>
+  
+  <!-- Hair -->
+  <ellipse cx="200" cy="120" rx="75" ry="60" fill="#8B4513"/>
+  <path d="M 125 140 Q 130 100 150 120 Q 170 90 200 110 Q 230 90 250 120 Q 270 100 275 140" fill="#8B4513"/>
+  
+  <!-- Eyes -->
+  <circle cx="180" cy="155" r="12" fill="#FFF"/>
+  <circle cx="220" cy="155" r="12" fill="#FFF"/>
+  <circle cx="183" cy="155" r="7" fill="#2C3E50"/>
+  <circle cx="223" cy="155" r="7" fill="#2C3E50"/>
+  
+  <!-- Eyebrows -->
+  <path d="M 165 140 Q 180 135 190 138" stroke="#5D4037" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M 210 138 Q 220 135 235 140" stroke="#5D4037" stroke-width="3" fill="none" stroke-linecap="round"/>
+  
+  <!-- Nose -->
+  <circle cx="200" cy="170" r="5" fill="#FFB366"/>
+  
+  <!-- Smile -->
+  <path d="M 175 185 Q 200 200 225 185" stroke="#2C3E50" stroke-width="4" fill="none" stroke-linecap="round"/>
+  
+  <!-- Body/Shirt -->
+  <rect x="130" y="230" width="140" height="120" rx="15" fill="#3498DB"/>
+  
+  <!-- Arms -->
+  <ellipse cx="110" cy="280" rx="25" ry="60" fill="#FFCC99" transform="rotate(-15 110 280)"/>
+  <ellipse cx="290" cy="280" rx="25" ry="60" fill="#FFCC99" transform="rotate(15 290 280)"/>
+  
+  <!-- Hands -->
+  <circle cx="100" cy="320" r="22" fill="#FFCC99"/>
+  <circle cx="300" cy="320" r="22" fill="#FFCC99"/>
+  
+  <!-- Tools in hands -->
+  <!-- Pencil in left hand -->
+  <rect x="85" y="310" width="10" height="60" fill="#FFD93D" transform="rotate(-25 90 340)"/>
+  <path d="M 75 365 L 85 355 L 95 365 Z" fill="#E67E22" transform="rotate(-25 85 360)"/>
+  
+  <!-- Paintbrush in right hand -->
+  <rect x="305" y="310" width="8" height="50" fill="#95A5A6" transform="rotate(25 309 335)"/>
+  <path d="M 300 355 Q 309 365 318 355" fill="#E74C3C" transform="rotate(25 309 360)"/>
+  
+  <!-- Decorative elements -->
+  <text x="50" y="100" font-size="35" fill="#E74C3C">❤️</text>
+  <text x="320" y="120" font-size="30" fill="#3498DB">🎨</text>
+  <text x="60" y="350" font-size="28" fill="#2ECC71">⭐</text>
+  <text x="310" y="370" font-size="28" fill="#FFD93D">✨</text>
+  
+  <!-- Stars around head -->
+  <text x="110" y="110" font-size="20" fill="#FFD93D">✨</text>
+  <text x="270" y="110" font-size="20" fill="#FFD93D">✨</text>
+</svg>

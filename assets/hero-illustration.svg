@@ -1,0 +1,85 @@
+<svg width="600" height="600" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#87CEEB;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E0F6FF;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Sky Background -->
+  <rect width="600" height="600" fill="url(#skyGrad)"/>
+  
+  <!-- Clouds -->
+  <ellipse cx="100" cy="100" rx="50" ry="30" fill="#FFF" opacity="0.8"/>
+  <ellipse cx="130" cy="95" rx="40" ry="25" fill="#FFF" opacity="0.8"/>
+  <ellipse cx="70" cy="95" rx="35" ry="20" fill="#FFF" opacity="0.8"/>
+  
+  <ellipse cx="450" cy="150" rx="60" ry="35" fill="#FFF" opacity="0.7"/>
+  <ellipse cx="490" cy="145" rx="45" ry="28" fill="#FFF" opacity="0.7"/>
+  
+  <!-- Sun -->
+  <circle cx="500" cy="80" r="40" fill="#FFD93D" opacity="0.9"/>
+  <circle cx="500" cy="80" r="35" fill="#FFC93D"/>
+  
+  <!-- Flying Birds -->
+  <path d="M 150 180 Q 160 175 170 180" stroke="#2C3E50" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M 170 180 Q 180 175 190 180" stroke="#2C3E50" stroke-width="3" fill="none" stroke-linecap="round"/>
+  
+  <path d="M 400 120 Q 410 115 420 120" stroke="#2C3E50" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M 420 120 Q 430 115 440 120" stroke="#2C3E50" stroke-width="3" fill="none" stroke-linecap="round"/>
+  
+  <!-- Character on Laptop -->
+  <!-- Laptop -->
+  <rect x="200" y="350" width="200" height="150" rx="10" fill="#34495E"/>
+  <rect x="210" y="360" width="180" height="110" rx="5" fill="#3498DB"/>
+  <rect x="220" y="370" width="160" height="90" fill="#E8F4F8"/>
+  
+  <!-- Laptop Base -->
+  <path d="M 180 500 L 240 500 L 230 510 L 370 510 L 360 500 L 420 500 L 410 520 L 190 520 Z" fill="#2C3E50"/>
+  
+  <!-- Character Head -->
+  <circle cx="300" cy="280" r="60" fill="#FFCC99"/>
+  
+  <!-- Hair -->
+  <path d="M 240 260 Q 250 220 270 240 Q 280 210 300 230 Q 320 210 330 240 Q 350 220 360 260" fill="#2C3E50"/>
+  <ellipse cx="270" cy="250" rx="35" ry="45" fill="#2C3E50"/>
+  <ellipse cx="330" cy="250" rx="35" ry="45" fill="#2C3E50"/>
+  
+  <!-- Eyes -->
+  <circle cx="280" cy="280" r="15" fill="#FFF"/>
+  <circle cx="320" cy="280" r="15" fill="#FFF"/>
+  <circle cx="285" cy="280" r="8" fill="#2C3E50"/>
+  <circle cx="325" cy="280" r="8" fill="#2C3E50"/>
+  <circle cx="288" cy="277" r="3" fill="#FFF"/>
+  <circle cx="328" cy="277" r="3" fill="#FFF"/>
+  
+  <!-- Glasses -->
+  <circle cx="280" cy="280" r="18" fill="none" stroke="#34495E" stroke-width="3"/>
+  <circle cx="320" cy="280" r="18" fill="none" stroke="#34495E" stroke-width="3"/>
+  <line x1="298" y1="280" x2="302" y2="280" stroke="#34495E" stroke-width="3"/>
+  
+  <!-- Smile -->
+  <path d="M 275 295 Q 300 305 325 295" stroke="#2C3E50" stroke-width="3" fill="none" stroke-linecap="round"/>
+  
+  <!-- Body -->
+  <rect x="230" y="340" width="140" height="100" rx="10" fill="#E74C3C"/>
+  
+  <!-- Arms -->
+  <ellipse cx="220" cy="390" rx="20" ry="50" fill="#FFCC99" transform="rotate(-20 220 390)"/>
+  <ellipse cx="380" cy="390" rx="20" ry="50" fill="#FFCC99" transform="rotate(20 380 390)"/>
+  
+  <!-- Hands on laptop -->
+  <circle cx="240" cy="420" r="18" fill="#FFCC99"/>
+  <circle cx="360" cy="420" r="18" fill="#FFCC99"/>
+  
+  <!-- Code symbols on screen -->
+  <text x="240" y="400" font-family="monospace" font-size="20" fill="#3498DB">&lt;/&gt;</text>
+  <text x="300" y="400" font-family="monospace" font-size="20" fill="#E74C3C">{}</text>
+  <text x="320" y="430" font-family="monospace" font-size="18" fill="#2ECC71">✓</text>
+  
+  <!-- Sparkles -->
+  <text x="150" y="250" font-size="30" fill="#FFD93D">✨</text>
+  <text x="430" y="300" font-size="25" fill="#FFD93D">✨</text>
+  <text x="180" y="450" font-size="20" fill="#FFD93D">⭐</text>
+  <text x="420" y="480" font-size="22" fill="#FFD93D">⭐</text>
+</svg>

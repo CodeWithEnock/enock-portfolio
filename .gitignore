@@ -1,0 +1,15 @@
+# Environment variables
+.env
+.env.*
+
+# Visual Studio Code
+.vscode/
+
+# JetBrains IDEs
+.idea/
+
+# Windows
+Thumbs.db
+
+# macOS
+.DS_Store

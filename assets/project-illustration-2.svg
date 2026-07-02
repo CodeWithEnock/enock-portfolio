@@ -1,0 +1,33 @@
+<svg width="500" height="350" viewBox="0 0 500 350" xmlns="http://www.w3.org/2000/svg">
+  <!-- Laptop -->
+  <rect x="100" y="100" width="300" height="180" rx="10" fill="#34495E"/>
+  <rect x="110" y="110" width="280" height="150" rx="5" fill="#2C3E50"/>
+  
+  <!-- Screen -->
+  <rect x="120" y="120" width="260" height="130" fill="#E8F4F8"/>
+  
+  <!-- Website Content -->
+  <!-- Header -->
+  <rect x="130" y="130" width="240" height="25" fill="#3498DB"/>
+  <circle cx="150" cy="142" r="6" fill="#FFF"/>
+  <circle cx="165" cy="142" r="6" fill="#FFF"/>
+  <circle cx="180" cy="142" r="6" fill="#FFF"/>
+  
+  <!-- Content blocks -->
+  <rect x="140" y="165" width="100" height="70" rx="5" fill="#FFF" stroke="#E0E0E0" stroke-width="2"/>
+  <rect x="250" y="165" width="100" height="70" rx="5" fill="#FFF" stroke="#E0E0E0" stroke-width="2"/>
+  
+  <!-- Laptop base -->
+  <path d="M 80 280 L 120 280 L 110 295 L 390 295 L 380 280 L 420 280 L 410 305 L 90 305 Z" fill="#2C3E50"/>
+  
+  <!-- Character peeking -->
+  <circle cx="430" cy="200" r="40" fill="#FFCC99"/>
+  <circle cx="420" cy="195" r="8" fill="#2C3E50"/>
+  <circle cx="440" cy="195" r="8" fill="#2C3E50"/>
+  <path d="M 420 210 Q 430 218 440 210" stroke="#2C3E50" stroke-width="2" fill="none"/>
+  
+  <!-- Decorations -->
+  <text x="30" y="150" font-size="35" fill="#3498DB">💻</text>
+  <text x="440" y="280" font-size="30" fill="#E74C3C">🚀</text>
+  <text x="50" y="270" font-size="28" fill="#FFD93D">✨</text>
+</svg>
